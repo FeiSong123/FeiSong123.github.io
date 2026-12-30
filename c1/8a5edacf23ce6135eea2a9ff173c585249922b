@@ -1,0 +1,18 @@
+contents/publications.yml
+  h_3b524421bd7c1d 17-34
+index.html
+  h_3b524421bd7c1d 57,149
+static/js/scripts.js
+  h_3b524421bd7c1d 200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "c18a5edacf23ce6135eea2a9ff173c585249922b",
+  "prompts": {},
+  "humans": {
+    "h_3b524421bd7c1d": {
+      "author": "FeiSong123 <xsong2008@126.com>"
+    }
+  }
+}
