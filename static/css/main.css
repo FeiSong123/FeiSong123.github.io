@@ -336,6 +336,11 @@ body.publications-view #publications {
     object-fit: cover;
 }
 
+.paper-thumb img[src$="/restorejev.jpg"] {
+    object-fit: contain;
+    background: #f5f3ee;
+}
+
 .paper-content {
     padding: 0.95rem 1rem;
 }
