@@ -197,14 +197,7 @@ function buildBibtex(p) {
     const type = p.bib_type || 'inproceedings';
     const clean = html => stripHtml(html).replace(/[✉️‡†*]/g, '').replace(/\s+/g, ' ').trim();
     const authors = clean(p.authors).split(',').map(s => s.trim()).filter(Boolean);
-    let authorStr;
-    if (authors.length <= 1) {
-        authorStr = authors[0] || '';
-    } else if (authors.length === 2) {
-        authorStr = authors.join(' and ');
-    } else {
-        authorStr = authors.slice(0, -1).join(', ') + ' and ' + authors[authors.length - 1];
-    }
+    const authorStr = authors.join(' and ');
 
     const lines = [
         `  title={${clean(p.title)}},`,

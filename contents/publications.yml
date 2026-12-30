@@ -14,6 +14,24 @@
 #   links       list of {label, icon, url} buttons
 #   repos       optional list of {owner, repo} to show star/fork badges
 papers:
+  - key: fei2026restorejev
+    title: "RestoreJev: Learning Agentic Image Restoration with System One Decisions"
+    authors: "<strong><u>Song Fei</u></strong>, Tian Ye, Sicheng Yang, Wenxue Li, Lei Zhu<sup>✉️</sup>"
+    venue: "Preprint 2026"
+    year: 2026
+    category: other
+    bib_type: misc
+    thumb: static/assets/gallery/restorejev.jpg
+    alt: "RestoreJev removes rain and haze from a photo of a dog"
+    links:
+      - { label: "Paper", icon: "", url: "https://w2genai-lab.github.io/RestoreJev/assets/RestoreJev.pdf" }
+      - { label: "Website", icon: "", url: "https://w2genai-lab.github.io/RestoreJev/" }
+      - { label: "Video", icon: "bi-play-circle-fill", url: "https://w2genai-lab.github.io/RestoreJev/#video" }
+      - { label: "GitHub", icon: "bi-github", url: "https://github.com/W2GenAI-Lab/RestoreJev" }
+      - { label: "HuggingFace", icon: "", url: "https://huggingface.co/W2GenAI/RestoreJev" }
+    repos:
+      - { owner: W2GenAI-Lab, repo: RestoreJev }
+
   - key: s2dlight2026
     title: "S2DLight: Single Step Diffusion Network via Degradation-Aware Adaptation for Surgical Endoscopic Image Low-Light Enhancement"
     authors: "<strong><u>Song Fei</u></strong>, Guanyi Wang, Tian Ye, Sixiang Chen, Jianyu Lai, Lei Zhu<sup>✉️</sup>"
