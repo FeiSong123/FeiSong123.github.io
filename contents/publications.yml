@@ -17,14 +17,14 @@ papers:
   - key: fei2026restorejev
     title: "RestoreJev: Learning Agentic Image Restoration with System One Decisions"
     authors: "<strong><u>Song Fei</u></strong>, Tian Ye, Sicheng Yang, Wenxue Li, Lei Zhu<sup>✉️</sup>"
-    venue: "Preprint 2026"
+    venue: "arXiv 2026"
     year: 2026
     category: other
     bib_type: misc
     thumb: static/assets/gallery/restorejev.jpg
     alt: "RestoreJev removes rain and haze from a photo of a dog"
     links:
-      - { label: "Paper", icon: "", url: "https://w2genai-lab.github.io/RestoreJev/assets/RestoreJev.pdf" }
+      - { label: "Paper", icon: "", url: "https://arxiv.org/abs/2612.49100" }
       - { label: "Website", icon: "", url: "https://w2genai-lab.github.io/RestoreJev/" }
       - { label: "Video", icon: "bi-play-circle-fill", url: "https://w2genai-lab.github.io/RestoreJev/#video" }
       - { label: "GitHub", icon: "bi-github", url: "https://github.com/W2GenAI-Lab/RestoreJev" }
